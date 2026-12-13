@@ -284,6 +284,15 @@
                 <p class="text-slate-400 text-sm mt-2">ចុចលើផ្នែកនីមួយៗដើម្បីមើលព័ត៌មានលម្អិតបន្ថែម</p>
             </div>
 
+ <!-- ==================== INTERACTIVE ORGANIZATIONAL CHART DIAGRAM ==================== -->
+    <section id="chart-view" class="py-16 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-amber-400 mb-2">Visual Diagram</h2>
+                <h3 class="font-moul text-2xl sm:text-3xl text-slate-100">ដ្យាក្រាមរចនាសម្ព័ន្ធស្ថាប័ន MSN</h3>
+                <p class="text-slate-400 text-sm mt-2">ចុចលើផ្នែកនីមួយៗដើម្បីមើលព័ត៌មានលម្អិតបន្ថែម</p>
+            </div>
+
             <!-- Interactive Tree Structure Wrapper -->
             <div class="overflow-x-auto pb-8 pt-4">
                 <div class="min-w-[850px] flex flex-col items-center">
@@ -385,6 +394,128 @@
                         </div>
                     </div>
 
+                    <!-- Vertical Line Splitter to 25 Provinces/Capital -->
+                    <div class="w-0.5 h-8 bg-amber-500/50"></div>
+                    <div class="w-[92%] h-0.5 bg-amber-500/40"></div>
+                    <div class="w-0.5 h-6 bg-amber-500/40"></div>
+
+                    <!-- 25 Capital & Provinces Grid -->
+                    <div class="w-full bg-slate-800/60 border border-slate-700/80 rounded-2xl p-4">
+                        <div class="text-center text-xs font-bold uppercase tracking-wider text-amber-400 mb-3">
+                            រាជធានី និងខេត្តទាំង ២៥ (25 Capital &amp; Provinces)
+                        </div>
+                        <div class="grid grid-cols-5 gap-2.5">
+                            <div onclick="openModal('province_phnom_penh')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">រាជធានីភ្នំពេញ</div>
+                                <div class="text-[10px] text-slate-400">Phnom Penh</div>
+                            </div>
+                            <div onclick="openModal('province_banteay_meanchey')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តបន្ទាយមានជ័យ</div>
+                                <div class="text-[10px] text-slate-400">Banteay Meanchey</div>
+                            </div>
+                            <div onclick="openModal('province_battambang')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តបាត់ដំបង</div>
+                                <div class="text-[10px] text-slate-400">Battambang</div>
+                            </div>
+                            <div onclick="openModal('province_kampong_cham')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកំពង់ចាម</div>
+                                <div class="text-[10px] text-slate-400">Kampong Cham</div>
+                            </div>
+                            <div onclick="openModal('province_kampong_chhnang')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកំពង់ឆ្នាំង</div>
+                                <div class="text-[10px] text-slate-400">Kampong Chhnang</div>
+                            </div>
+
+                            <div onclick="openModal('province_kampong_speu')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកំពង់ស្ពឺ</div>
+                                <div class="text-[10px] text-slate-400">Kampong Speu</div>
+                            </div>
+                            <div onclick="openModal('province_kampong_thom')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកំពង់ធំ</div>
+                                <div class="text-[10px] text-slate-400">Kampong Thom</div>
+                            </div>
+                            <div onclick="openModal('province_kampot')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកំពត</div>
+                                <div class="text-[10px] text-slate-400">Kampot</div>
+                            </div>
+                            <div onclick="openModal('province_kandal')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកណ្តាល</div>
+                                <div class="text-[10px] text-slate-400">Kandal</div>
+                            </div>
+                            <div onclick="openModal('province_kep')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកែប</div>
+                                <div class="text-[10px] text-slate-400">Kep</div>
+                            </div>
+
+                            <div onclick="openModal('province_koh_kong')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តកោះកុង</div>
+                                <div class="text-[10px] text-slate-400">Koh Kong</div>
+                            </div>
+                            <div onclick="openModal('province_kratie')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តក្រចេះ</div>
+                                <div class="text-[10px] text-slate-400">Kratie</div>
+                            </div>
+                            <div onclick="openModal('province_mondulkiri')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តមណ្ឌលគិរី</div>
+                                <div class="text-[10px] text-slate-400">Mondulkiri</div>
+                            </div>
+                            <div onclick="openModal('province_oddar_meanchey')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តឧត្តរមានជ័យ</div>
+                                <div class="text-[10px] text-slate-400">Oddar Meanchey</div>
+                            </div>
+                            <div onclick="openModal('province_pailin')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តប៉ៃលិន</div>
+                                <div class="text-[10px] text-slate-400">Pailin</div>
+                            </div>
+
+                            <div onclick="openModal('province_preah_sihanouk')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តព្រះសីហនុ</div>
+                                <div class="text-[10px] text-slate-400">Preah Sihanouk</div>
+                            </div>
+                            <div onclick="openModal('province_preah_vihear')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តព្រះវិហារ</div>
+                                <div class="text-[10px] text-slate-400">Preah Vihear</div>
+                            </div>
+                            <div onclick="openModal('province_prey_veng')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តព្រៃវែង</div>
+                                <div class="text-[10px] text-slate-400">Prey Veng</div>
+                            </div>
+                            <div onclick="openModal('province_pursat')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តពោធិ៍សាត់</div>
+                                <div class="text-[10px] text-slate-400">Pursat</div>
+                            </div>
+                            <div onclick="openModal('province_ratanakiri')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តរតនគិរី</div>
+                                <div class="text-[10px] text-slate-400">Ratanakiri</div>
+                            </div>
+
+                            <div onclick="openModal('province_siem_reap')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តសៀមរាប</div>
+                                <div class="text-[10px] text-slate-400">Siem Reap</div>
+                            </div>
+                            <div onclick="openModal('province_stung_treng')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តស្ទឹងត្រែង</div>
+                                <div class="text-[10px] text-slate-400">Stung Treng</div>
+                            </div>
+                            <div onclick="openModal('province_svay_rieng')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តស្វាយរៀង</div>
+                                <div class="text-[10px] text-slate-400">Svay Rieng</div>
+                            </div>
+                            <div onclick="openModal('province_takeo')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តតាកែវ</div>
+                                <div class="text-[10px] text-slate-400">Takeo</div>
+                            </div>
+                            <div onclick="openModal('province_tboung_khmum')" class="cursor-pointer bg-slate-900/90 border border-slate-700 hover:border-amber-400 px-3 py-2 rounded-lg text-center transition-all hover:-translate-y-0.5">
+                                <div class="text-xs font-semibold text-slate-200">ខេត្តត្បូងឃ្មុំ</div>
+                                <div class="text-[10px] text-slate-400">Tboung Khmum</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
                 </div>
             </div>
         </div>
