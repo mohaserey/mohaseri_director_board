@@ -284,25 +284,35 @@
                 <p class="text-slate-400 text-sm mt-2">ចុចលើផ្នែកនីមួយៗដើម្បីមើលព័ត៌មានលម្អិតបន្ថែម</p>
             </div>
 
- <!-- ==================== INTERACTIVE ORGANIZATIONAL CHART DIAGRAM ==================== -->
-    <section id="chart-view" class="py-16 bg-slate-900 text-white relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-amber-400 mb-2">Visual Diagram</h2>
-                <h3 class="font-moul text-2xl sm:text-3xl text-slate-100">ដ្យាក្រាមរចនាសម្ព័ន្ធស្ថាប័ន MSN</h3>
-                <p class="text-slate-400 text-sm mt-2">ចុចលើផ្នែកនីមួយៗដើម្បីមើលព័ត៌មានលម្អិតបន្ថែម</p>
-            </div>
-
             <!-- Interactive Tree Structure Wrapper -->
             <div class="overflow-x-auto pb-8 pt-4">
-                <div class="min-w-[850px] flex flex-col items-center">
-                    
-                    <!-- Top Level: Shareholder -->
-                    <div onclick="openModal('shareholder')" class="cursor-pointer bg-gradient-to-r from-amber-600 to-amber-500 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg hover:brightness-110 transition-transform transform hover:-translate-y-1 flex items-center gap-3">
-                        <i class="fa-solid fa-users text-xl"></i>
-                        <div class="text-left">
-                            <div class="text-xs uppercase tracking-wider text-slate-900 font-extrabold">Shareholder / Convenience Level</div>
-                            <div class="font-moul text-lg">ម្ចាស់ភាគហ៊ុន (Shareholder)</div>
+                <div class="min-w-[920px] flex flex-col items-center">
+
+                    <!-- Top Level: Shareholder + Left Arrow to Founder (65% Share) -->
+                    <div class="flex items-center justify-center">
+                        <!-- Left Node: Founder Shareholder 65% -->
+                        <div onclick="openModal('founder_shareholder')" class="cursor-pointer bg-slate-800 border-2 border-amber-400 text-amber-300 font-bold px-5 py-3.5 rounded-xl shadow-lg hover:bg-slate-750 transition-transform transform hover:-translate-y-1 flex items-center gap-3">
+                            <i class="fa-solid fa-crown text-amber-400 text-lg"></i>
+                            <div class="text-left">
+                                <div class="text-[10px] uppercase tracking-wider text-amber-400 font-extrabold">អគ្គស្ថាបនិក • ភាគហ៊ុន ៦៥%</div>
+                                <div class="font-bold text-sm text-white">ឯកឧត្តម មុនី</div>
+                                <div class="text-[11px] text-amber-300 font-semibold">គ្រប់គ្រងភាគហ៊ុន 65%</div>
+                            </div>
+                        </div>
+
+                        <!-- Arrow Pointing Left (Shareholder -> Founder 65%) -->
+                        <div class="flex items-center px-2">
+                            <i class="fa-solid fa-arrow-left text-amber-400 text-base"></i>
+                            <div class="w-8 h-0.5 bg-amber-400"></div>
+                        </div>
+
+                        <!-- Center Top Node: Shareholder -->
+                        <div onclick="openModal('shareholder')" class="cursor-pointer bg-gradient-to-r from-amber-600 to-amber-500 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg hover:brightness-110 transition-transform transform hover:-translate-y-1 flex items-center gap-3">
+                            <i class="fa-solid fa-users text-xl"></i>
+                            <div class="text-left">
+                                <div class="text-xs uppercase tracking-wider text-slate-900 font-extrabold">Shareholder / Convenience Level</div>
+                                <div class="font-moul text-lg">ម្ចាស់ភាគហ៊ុន (Shareholder)</div>
+                            </div>
                         </div>
                     </div>
 
@@ -318,8 +328,17 @@
                         </div>
                     </div>
 
+                    <!-- Arrow Below Board of Directors: Chairman of the Board -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-0.5 h-4 bg-amber-400"></div>
+                        <i class="fa-solid fa-arrow-down text-amber-400 text-sm -my-1"></i>
+                        <div onclick="openModal('chairman')" class="mt-2 cursor-pointer bg-amber-500/15 border border-amber-400 text-amber-300 font-bold px-5 py-2 rounded-lg text-xs tracking-wide hover:bg-amber-500/25 transition-all">
+                            ប្រធានក្រុមប្រឹក្សាភិបាល
+                        </div>
+                    </div>
+
                     <!-- Vertical Line Splitter -->
-                    <div class="w-0.5 h-10 bg-amber-500"></div>
+                    <div class="w-0.5 h-8 bg-amber-500"></div>
 
                     <!-- Horizontal Connector Bar for 5 Departments -->
                     <div class="w-[80%] h-0.5 bg-amber-500/50 relative">
@@ -391,6 +410,15 @@
                         <i class="fa-solid fa-network-wired text-amber-400"></i>
                         <div class="text-left">
                             <div class="font-moul text-base">គណៈកម្មាធិការប្រតិបត្តិ (Executive Committee)</div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow Below Executive Committee: CEO / នាយកប្រតិបត្តិ -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-0.5 h-4 bg-amber-400"></div>
+                        <i class="fa-solid fa-arrow-down text-amber-400 text-sm -my-1"></i>
+                        <div onclick="openModal('ceo')" class="mt-2 cursor-pointer bg-amber-500/15 border border-amber-400 text-amber-300 font-bold px-5 py-2 rounded-lg text-xs tracking-wide hover:bg-amber-500/25 transition-all">
+                            នាយកប្រតិបត្តិ
                         </div>
                     </div>
 
@@ -512,6 +540,10 @@
                         </div>
                     </div>
 
+                </div>
+            </div>
+        </div>
+    </section>
                 </div>
             </div>
         </div>
